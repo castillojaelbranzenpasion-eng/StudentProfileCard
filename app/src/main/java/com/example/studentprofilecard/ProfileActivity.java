@@ -10,6 +10,7 @@ import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
 
+// Displays the student's profile details and action buttons
 public class ProfileActivity extends AppCompatActivity {
 
     private String name, course, year, email;
